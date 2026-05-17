@@ -1,16 +1,20 @@
-## Hi there 👋
+# Balaji Koshti
 
-<!--
-**BalajiKoshti/BalajiKoshti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent researcher focused on:
 
-Here are some ideas to get you started:
+- falsification-based validation frameworks
+- nonlinear dynamics
+- recursive systems
+- time-series structure analysis
+- reproducibility-oriented scientific computing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Repository
+
+- [n1n2n4-falsification-framework](https://github.com/BalajiKoshti/n1n2n4-falsification-framework)
+
+## Research Interests
+
+- structural validation
+- interaction topology
+- closure dynamics
+- falsification methods
